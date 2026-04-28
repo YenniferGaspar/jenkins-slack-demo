@@ -18,6 +18,7 @@ pipeline {
         stage('Test') {
             steps {
                 echo 'Ejecutando pruebas...'
+                error('Simulando error para prueba')
             }
         }
     }
